@@ -193,7 +193,7 @@
             </h2>
 
             <p id="displayMainMessage" class="text-sm sm:text-base text-slate-600 leading-relaxed mb-6 px-1">
-                คิดถึงน้องมาาาากกกเลยนะรู้ไหม(ถึงเราจะพึ่งคุยกันเมื่อวานก็เถอะ😄😄) ไม่รู้น้องจะคิดถึงพี่บ้างหรือเปล่า แต่น้องคงคิดถึงพี่แหละใช่ไหม ต้องคิดถึงอยู่แล้วสิ55555 พี่รอจะเจอน้องทุกๆๆวันเลยย แต่หวังว่าเราจะได้เจอกันนะรอบนี้ แล้วก็หลังเจอกันเราคงมีไีเปลี่ยนไปเนอะๆๆๆๆๆ😁😁😁 พอพี่ได้พูดไรแบบนี้แล้วขอต่ออีกหน่อยละกัน บางครั้งที่น้องพูดน้อยพี่ก็แอบคิดนะน้องเบื่อพี่หรือเปล่า หรือว่าน้องรำคาญพี่เปล่าเลยไม่ค่อยพูดเท่าไหร่ แต่คงไม่ใช่หรอกใช่ไหม🥹🥹🥹 พี่เชื่อว่าไม่55555 แล้วความสัมพันธ์เราคงจะดีขึ้นไปเรื่อยๆน้าา😁😁😁😁😁
+                คิดถึงน้องมาาาากกกเลยนะรู้ไหม(ถึงเราจะพึ่งคุยกันเมื่อวานก็เถอะ😄😄) ไม่รู้น้องจะคิดถึงพี่บ้างหรือเปล่า แต่น้องคงคิดถึงพี่แหละใช่ไหม ต้องคิดถึงอยู่แล้วสิ55555 พี่รอจะเจอน้องทุกๆๆวันเลยย แต่หวังว่าเราจะได้เจอกันนะรอบนี้ แล้วก็หลังเจอกันเราคงมีไรเปลี่ยนไปเนอะๆๆๆๆๆ😁😁😁 พอพี่ได้พูดไรแบบนี้แล้วขอต่ออีกหน่อยละกัน บางครั้งที่น้องพูดน้อยพี่ก็แอบคิดนะน้องเบื่อพี่หรือเปล่า หรือว่าน้องรำคาญพี่เปล่าเลยไม่ค่อยพูดเท่าไหร่ แต่คงไม่ใช่หรอกใช่ไหม🥹🥹🥹 พี่เชื่อว่าไม่55555 แล้วความสัมพันธ์เราคงจะดีขึ้นไปเรื่อยๆน้าา😁😁😁😁😁
             </p>
 
             <!-- กล่องแสดงสถานะความคิดถึง -->
@@ -261,7 +261,7 @@
         <!-- ท้ายการ์ด -->
         <footer class="text-center mt-1 flex flex-col items-center gap-1.5 no-select">
             <p class="font-cute text-sm text-slate-600">
-                ส่งด้วยความคิดถึงจาก <span id="displaySender" class="font-semibold text-pink-600">คนที่แอบยิ้มเวลาคุยกับเธอ</span> 💌
+                ส่งด้วยความคิดถึงจาก <span id="displaySender" class="font-semibold text-pink-600">คนหล่อที่แอบยิ้มเวลาคุยกับน้องคนสวย</span> 💌
             </p>
             <button onclick="resetToEnvelope()" class="text-xs text-slate-400 hover:text-pink-600 underline underline-offset-4">
                 ดูซองจดหมายอีกครั้ง
@@ -472,9 +472,8 @@
         import { getFirestore, doc, getDoc, setDoc, updateDoc, addDoc, onSnapshot, collection, increment, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
         // 1. ตั้งค่าเริ่มต้นของแอป
-        const LOCAL_STORAGE_KEY = 'miss_you_card_saved_state_v1';
+        const LOCAL_STORAGE_KEY = 'miss_you_card_saved_state_v2';
         const defaultConfigData = {
-            const defaultConfigData = {
             recipient: "อุ๋งอิ๋ง",
             message: "คิดถึงน้องมาาาากกกเลยนะรู้ไหม(ถึงเราจะพึ่งคุยกันเมื่อวานก็เถอะ😄😄) ไม่รู้น้องจะคิดถึงพี่บ้างหรือเปล่า แต่น้องคงคิดถึงพี่แหละใช่ไหม ต้องคิดถึงอยู่แล้วสิ55555 พี่รอจะเจอน้องทุกๆๆวันเลยย แต่หวังว่าเราจะได้เจอกันนะรอบนี้ แล้วก็หลังเจอกันเราคงมีไรเปลี่ยนไปเนอะๆๆๆๆๆ😁😁😁 พอพี่ได้พูดไรแบบนี้แล้วขอต่ออีกหน่อยละกัน บางครั้งที่น้องพูดน้อยพี่ก็แอบคิดนะน้องเบื่อพี่หรือเปล่า หรือว่าน้องรำคาญพี่เปล่าเลยไม่ค่อยพูดเท่าไหร่ แต่คงไม่ใช่หรอกใช่ไหม🥹🥹🥹 พี่เชื่อว่าไม่55555 แล้วความสัมพันธ์เราคงจะดีขึ้นไปเรื่อยๆน้าา😁😁😁😁😁",
             sender: "คนหล่อที่แอบยิ้มเวลาคุยกับน้องคนสวย",
@@ -484,7 +483,6 @@
             cardReads: 0,
             lastActiveText: "ยังไม่มีข้อมูล",
             lastActionText: "รอคนพิเศษเปิดอ่าน..."
-
         };
 
         // โหลดค่าที่เคยบันทึกไว้ในเครื่อง (Fallback) และค่าจาก URL Parameters
@@ -586,7 +584,6 @@
                 auth = getAuth(app);
                 db = getFirestore(app);
 
-                // ทำตามกฎ RULE 3: Authenticate ก่อนเสมอและรอให้เสร็จสมบูรณ์
                 authReadyPromise = (async () => {
                     try {
                         if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
@@ -616,7 +613,7 @@
             }
         }
 
-        // ตั้งค่า Listener รับข้อมูลเรียลไทม์จาก Firestore (RULE 1 & RULE 2)
+        // ตั้งค่า Listener รับข้อมูลเรียลไทม์จาก Firestore
         function setupRealtimeListeners() {
             if (!db || !currentUser) return;
 
@@ -627,7 +624,6 @@
                     const data = docSnap.data();
                     const params = new URLSearchParams(window.location.search);
 
-                    // รักษาค่าจาก URL หากผู้รับเปิดผ่านลิงก์ที่แนบข้อความมา
                     const mergedState = { ...currentState, ...data };
                     if (hasUrlOverride) {
                         if (params.get('to')) mergedState.recipient = params.get('to');
@@ -639,7 +635,6 @@
                     persistToLocalFallback(currentState);
                     applyStateToUI();
                 } else {
-                    // สร้างเอกสารเริ่มต้นจากค่าปัจจุบันหากยังไม่มีในคลาวด์
                     try {
                         await setDoc(cardDocRef, currentState, { merge: true });
                     } catch (writeErr) {
@@ -650,14 +645,12 @@
                 console.error("Error listening to main_card:", error);
             });
 
-            // คอลเลกชันเก็บข้อความตอบกลับทั้งหมด (ไม่ใช้ orderBy ใน query ตาม RULE 2)
             const repliesColRef = collection(db, 'artifacts', appId, 'public', 'data', 'miss_you_replies');
             onSnapshot(repliesColRef, (snapshot) => {
                 const replies = [];
                 snapshot.forEach((doc) => {
                     replies.push({ id: doc.id, ...doc.data() });
                 });
-                // เรียงลำดับจากใหม่ไปเก่าใน JavaScript Memory
                 replies.sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
                 renderRepliesList(replies);
             }, (error) => {
@@ -667,7 +660,6 @@
 
         // อัปเดตข้อมูลทั้งหมดลงหน้าจอทั้งหน้าบ้านและหลังบ้าน
         function applyStateToUI(forceSyncInputs = false) {
-            // หน้าบ้าน
             document.getElementById('introRecipient').textContent = currentState.recipient;
             document.getElementById('displayRecipient').textContent = currentState.recipient;
             document.getElementById('displayMainMessage').textContent = currentState.message;
@@ -675,14 +667,12 @@
             document.getElementById('missCounter').textContent = (currentState.missClicks || 0).toLocaleString();
             document.getElementById('dynamicSweetQuote').textContent = getMilestoneQuote(currentState.missClicks || 0);
 
-            // หลังบ้าน (สถิติ)
             document.getElementById('statMissClicks').textContent = (currentState.missClicks || 0).toLocaleString();
             document.getElementById('statEnvelopeOpens').textContent = (currentState.envelopeOpens || 0).toLocaleString();
             document.getElementById('statCardReads').textContent = (currentState.cardReads || 0).toLocaleString();
             document.getElementById('statLastActive').textContent = currentState.lastActiveText || "ยังไม่มีข้อมูล";
             document.getElementById('statLastAction').textContent = currentState.lastActionText || "รอคนพิเศษเปิดอ่าน...";
 
-            // หลังบ้าน (ช่องตั้งค่า - ป้องกันการเขียนทับขณะที่ผู้ใช้กำลังพิมพ์แก้ไขอยู่)
             const activeId = document.activeElement ? document.activeElement.id : '';
             const isTypingInSettings = ['adminInputRecipient', 'adminInputMessage', 'adminInputSender', 'adminInputPin'].includes(activeId);
 
@@ -694,7 +684,6 @@
             }
         }
 
-        // แสดงรายการข้อความตอบกลับในหน้าหลังบ้าน
         function renderRepliesList(replies) {
             const container = document.getElementById('repliesListContainer');
             document.getElementById('replyCountBadge').textContent = replies.length;
@@ -731,11 +720,9 @@
             })[m]);
         }
 
-        // ฟังก์ชันอัปเดตสถิติขึ้น Firestore แบบ Atomic พร้อมสำรองลงเครื่อง
         async function recordInteraction(updates) {
             const nowText = formatThaiDateTime(new Date());
 
-            // อัปเดต State ในเครื่องทันทีให้ลื่นไหล
             if (updates.missClicks) currentState.missClicks = (currentState.missClicks || 0) + 1;
             if (updates.envelopeOpens) currentState.envelopeOpens = (currentState.envelopeOpens || 0) + 1;
             if (updates.cardReads) currentState.cardReads = (currentState.cardReads || 0) + 1;
@@ -764,7 +751,7 @@
         }
 
         // ==========================================
-        // 3. ฟังก์ชันการทำงานหน้าบ้าน (ผูกกับ window)
+        // 3. ฟังก์ชันการทำงานหน้าบ้าน
         // ==========================================
         function getMilestoneQuote(count) {
             if (count === 0) return "ลองกดปุ่มข้างล่างส่งความคิดถึงให้กันหน่อยสิ 💗";
@@ -791,7 +778,6 @@
             const rect = envelopeBox.getBoundingClientRect();
             spawnBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 25);
 
-            // บันทึกการเปิดซองจดหมายลงฐานข้อมูล
             recordInteraction({
                 envelopeOpens: 1,
                 lastActionText: "เพิ่งเปิดอ่านซองจดหมาย 💌"
@@ -843,7 +829,6 @@
             const y = event.clientY || rect.top;
             spawnBurst(x, y, 12);
 
-            // บันทึกการกดคิดถึงลงฐานข้อมูล
             recordInteraction({
                 missClicks: 1,
                 lastActionText: `กดส่งความคิดถึง (รวม ${(currentState.missClicks || 0) + 1} ครั้ง) 💗`
@@ -865,7 +850,6 @@
             
             playChimeNote(587.33);
 
-            // บันทึกการเปิดอ่านการ์ดความในใจลงฐานข้อมูล
             recordInteraction({
                 cardReads: 1,
                 lastActionText: `เปิดอ่านการ์ดใบที่ ${currentReasonIndex + 1} ✨`
@@ -1009,12 +993,10 @@
             const sender = document.getElementById('adminInputSender').value.trim() || defaultConfigData.sender;
             const adminPin = document.getElementById('adminInputPin').value.trim() || "zuluzambalu";
 
-            // แสดงสถานะกำลังบันทึก
             saveBtn.disabled = true;
             saveBtn.classList.add('opacity-75', 'cursor-wait');
             saveText.textContent = "กำลังบันทึก...";
 
-            // อัปเดต State ในหน่วยความจำและ LocalStorage ทันที
             currentState.recipient = recipient;
             currentState.message = message;
             currentState.sender = sender;
@@ -1025,7 +1007,6 @@
             persistToLocalFallback(currentState);
             applyStateToUI(true);
 
-            // อัปเดต URL ในแถบ Address Bar ของเบราว์เซอร์ให้ตรงกับค่าล่าสุด (เผื่อรีเฟรชหน้า)
             try {
                 const updatedUrl = new URL(window.location.href);
                 updatedUrl.searchParams.delete('admin');
@@ -1065,38 +1046,6 @@
                 saveBtn.disabled = false;
                 saveBtn.classList.remove('opacity-75', 'cursor-wait');
                 saveText.textContent = "บันทึกการตั้งค่า";
-            }
-        };
-
-        window.saveAdminSettings = async function () {
-            const recipient = document.getElementById('adminInputRecipient').value.trim() || defaultConfigData.recipient;
-            const message = document.getElementById('adminInputMessage').value.trim() || defaultConfigData.message;
-            const sender = document.getElementById('adminInputSender').value.trim() || defaultConfigData.sender;
-            const adminPin = document.getElementById('adminInputPin').value.trim() || "zuluzambalu";
-
-            currentState.recipient = recipient;
-            currentState.message = message;
-            currentState.sender = sender;
-            currentState.adminPin = adminPin;
-            applyStateToUI();
-
-            if (!db || !currentUser) {
-                showToast("บันทึกการตั้งค่าเรียบร้อยแล้ว ✨");
-                return;
-            }
-
-            try {
-                const cardDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'miss_you_state', 'main_card');
-                await setDoc(cardDocRef, {
-                    recipient,
-                    message,
-                    sender,
-                    adminPin
-                }, { merge: true });
-                showToast("บันทึกขึ้นฐานข้อมูลเรียบร้อยแล้ว! ✨");
-            } catch (e) {
-                console.error("Save settings error:", e);
-                showToast("เกิดข้อผิดพลาดในการบันทึก กรุณาลองใหม่");
             }
         };
 
@@ -1142,7 +1091,6 @@
         };
 
         window.copyFrontLink = function () {
-            // ดึงค่าล่าสุดจากช่องกรอก (หากกำลังแก้ไขอยู่) หรือจาก State ปัจจุบัน
             const recipientInput = document.getElementById('adminInputRecipient');
             const messageInput = document.getElementById('adminInputMessage');
             const senderInput = document.getElementById('adminInputSender');
@@ -1151,7 +1099,6 @@
             const msgVal = (messageInput && messageInput.value.trim()) || currentState.message;
             const fromVal = (senderInput && senderInput.value.trim()) || currentState.sender;
 
-            // สร้างลิงก์ที่เข้ารหัสชื่อคนรับ ข้อความ และชื่อคนส่งลงใน URL Params โดยตรง
             const shareUrl = new URL(window.location.href.split('?')[0]);
             shareUrl.searchParams.set('to', toVal);
             shareUrl.searchParams.set('msg', msgVal);
@@ -1456,7 +1403,6 @@
             animateParticles();
             initFirebase();
 
-            // ตรวจสอบพารามิเตอร์ ?admin=1 สำหรับเปิดหน้าล็อกอินหลังบ้านทันที
             const params = new URLSearchParams(window.location.search);
             if (params.get('admin') === '1') {
                 openAdminGate();
